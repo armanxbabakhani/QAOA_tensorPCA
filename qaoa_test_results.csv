@@ -1,0 +1,3 @@
+N,M,k,noise_target,noise_actual,p_layers,overlap,energy,time_s,iterations
+6,18,3,0.25,0.277778,6,0.239969,-0.108563,62.33,200
+7,24,3,0.25,0.291667,6,0.121370,-0.850654,112.50,185
